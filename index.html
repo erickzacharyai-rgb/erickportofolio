@@ -103,6 +103,9 @@ img,video{max-width:100%}
 .item .xp{position:absolute;right:10px;top:10px;z-index:2;font:8px 'Press Start 2P';color:var(--lime);text-shadow:2px 2px 0 var(--ink)}
 .item .play{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transition:.2s;background:rgba(17,17,17,.25)}
 .item:hover .play{opacity:1}
+.item .snd{position:absolute;left:10px;bottom:10px;z-index:2;font:8px 'Press Start 2P';background:var(--ink);color:var(--lime);border:2px solid var(--lime);padding:6px 7px;border-radius:6px;pointer-events:none;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+@media(hover:none){.item .play{opacity:1;background:transparent}.item .play b{width:44px;height:44px;font-size:16px;opacity:.9}}
 .item .play b{width:58px;height:58px;border-radius:50%;background:var(--lime);border:3px solid var(--ink);display:grid;place-items:center;font-size:20px;box-shadow:4px 4px 0 var(--ink)}
 .item .cap{padding:12px 14px 14px;border-top:3px solid var(--ink)}
 .item h3{font:17px 'Bagel Fat One';text-transform:uppercase;line-height:1.05}
@@ -388,6 +391,7 @@ const W=[
  ['desain','i',P+'foto-edit-02','Payday Sale','Banner promo','Banner promo payday untuk apparel.'],
  ['desain','i',P+'foto-edit-03','Coming Soon','Teaser koleksi','Teaser peluncuran koleksi baru.'],
 ];
+const SILENT=[P+'vid-ai-02',P+'vid-edit-05']; // file aslinya memang tanpa audio
 const CATS=[['terbaru','TERBARU'],['semua','SEMUA'],['video','VIDEO EDIT'],['ai','VIDEO AI'],['foto','FOTO AI & PRODUK'],['desain','DESAIN'],['animasi','ANIMASI']];
 const groups={semua:()=>true,terbaru:c=>c==='terbaru'||c==='animasi'};
 const grid=document.getElementById('grid'), tabs=document.getElementById('tabs');
@@ -397,7 +401,7 @@ W.forEach((w,i)=>{
   const el=document.createElement('div');
   el.className='item'; el.dataset.cat=c; el.dataset.i=i;
   const tag={video:'VIDEO',ai:'VIDEO AI',foto:'FOTO',desain:'DESAIN',animasi:t==='v'?'ANIMASI':'THUMBNAIL',terbaru:t==='v'?'VIDEO':'DESAIN'}[c];
-  el.innerHTML=`<span class="tag ${t==='v'?'':'p'}">${tag}</span>${t==='v'?'<span class="xp">+100 XP</span>':''}<div class="media">${t==='v'?`<video src="${f}.mp4" poster="${f}-poster.jpg" muted loop playsinline preload="none"></video><div class="play"><b>▶</b></div>`:`<img src="${f}.jpg" alt="${ti}" loading="lazy">`}</div><div class="cap"><h3>${ti}</h3><p>${sub}</p></div>`;
+  el.innerHTML=`<span class="tag ${t==='v'?'':'p'}">${tag}</span>${t==='v'?'<span class="xp">+100 XP</span>':''}<div class="media">${t==='v'?`<video src="${f}.mp4" poster="${f}-poster.jpg" muted loop playsinline preload="none"></video><div class="play"><b>▶</b></div>${SILENT.includes(f)?'':'<span class="snd">🔊 KLIK UNTUK SUARA</span>'}`:`<img src="${f}.jpg" alt="${ti}" loading="lazy">`}</div><div class="cap"><h3>${ti}</h3><p>${sub}</p></div>`;
   grid.appendChild(el);
 });
 CATS.forEach(([k,l])=>{
@@ -417,7 +421,7 @@ grid.addEventListener('click',e=>{const it=e.target.closest('.item');if(!it)retu
   document.querySelectorAll('.item video').forEach(v=>v.pause());
   mm.innerHTML=t==='v'?`<video src="${f}.mp4" controls autoplay playsinline></video>`:`<img src="${f}.jpg" alt="${ti}">`;
   document.getElementById('mtag').textContent=t==='v'?'▶ NOW PLAYING':'★ VIEW';
-  document.getElementById('mtitle').textContent=ti;document.getElementById('mdesc').textContent=d;
+  document.getElementById('mtitle').textContent=ti;document.getElementById('mdesc').textContent=d+(SILENT.includes(f)?' (Video ini tanpa audio.)':'');
   modal.classList.add('open');document.body.style.overflow='hidden';});
 function closeM(){modal.classList.remove('open');mm.innerHTML='';document.body.style.overflow=''}
 document.getElementById('mclose').onclick=closeM;modal.onclick=e=>{if(e.target===modal)closeM()};
