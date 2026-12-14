@@ -1,1086 +1,436 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Erick Zachary Cantona — Creative Director, AI Specialist, Video Editor (CapCut Expert), & Social Media Manager. Portofolio Profesional.">
-  <title>Erick Zachary Cantona — Portofolio Kreatif</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erick Zachary Cantona — Portofolio 2026</title>
+<meta name="description" content="Portofolio Erick Zachary Cantona: content creator, video editor, dan social media specialist di Bandung. Iklan brand, konten edukasi talking head + AI, kampanye produk, dan animasi YouTube.">
+<meta property="og:title" content="Erick Zachary Cantona — Portofolio 2026">
+<meta property="og:description" content="Content creator, video editor & social media specialist di Bandung.">
+<meta property="og:image" content="assets/portfolio/terbaru/kael-nandao-feed1.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23C8FF2E'/><text x='16' y='23' font-size='18' text-anchor='middle' font-family='Arial Black' fill='%23111'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Press+Start+2P&family=Gochi+Hand&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111111;--lime:#C8FF2E;--pink:#FF6EC7;--blue:#2E3BFF;--cream:#FFF5E1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--blue);color:var(--cream);font-family:'Space Mono',monospace;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,video{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.gridbg{background-image:linear-gradient(rgba(255,255,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.09) 1px,transparent 1px);background-size:44px 44px}
+.checker{height:30px;background:conic-gradient(var(--ink) 25%,var(--cream) 0 50%,var(--ink) 0 75%,var(--cream) 0) 0 0/30px 30px}
+.btn{font:13px 'Press Start 2P';padding:16px 20px;border:3px solid var(--ink);border-radius:10px;box-shadow:5px 5px 0 var(--ink);transition:transform .12s,box-shadow .12s;display:inline-flex;gap:10px;align-items:center;cursor:pointer;color:var(--ink)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--ink)}
+.btn.lime{background:var(--lime)}.btn.pink{background:var(--pink)}.btn.cream{background:var(--cream)}
+.blink{animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.level{font:10px 'Press Start 2P';color:var(--pink);margin-bottom:14px;display:block;line-height:1.6}
+.big{font-family:'Bagel Fat One';text-transform:uppercase;line-height:.9;-webkit-text-stroke:2px var(--ink);paint-order:stroke fill}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+
+/* HUD */
+.hud{position:sticky;top:0;z-index:60;background:var(--ink);display:flex;justify-content:space-between;align-items:center;padding:12px 22px;font:10px 'Press Start 2P';letter-spacing:.05em}
+.hud .hearts{color:var(--pink)}
+.hud nav{display:flex;gap:22px}
+.hud nav a:hover{color:var(--lime)}
+.hud .score{color:var(--lime)}
+@media(max-width:760px){.hud nav{display:none}}
+
+/* HERO */
+.hero{position:relative;min-height:calc(100vh - 38px);padding:56px 6vw 110px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:center}
+.title .l1,.title .l2,.title .l3{display:block;-webkit-text-stroke:3px var(--ink);text-shadow:6px 6px 0 var(--ink)}
+.title .l1,.title .l2{font-size:clamp(54px,9.4vw,138px);color:var(--lime)}
+.title .l3{font-size:clamp(46px,7.6vw,112px);color:var(--pink);margin-top:6px}
+.slam{opacity:0;transform:scale(2.4) rotate(-6deg);animation:slam .55s cubic-bezier(.2,1.6,.4,1) forwards}
+.title .l2{animation-delay:.18s}.title .l3{animation-delay:.36s}
+@keyframes slam{to{opacity:1;transform:none}}
+.edition{margin-top:26px;font:12px 'Press Start 2P';line-height:1.9}
+.edition b{color:var(--lime);font-weight:400}
+.bubble{display:inline-block;margin-top:24px;background:var(--cream);color:var(--ink);border:3px solid var(--ink);border-radius:18px;padding:10px 18px;font:26px 'Gochi Hand';box-shadow:5px 5px 0 var(--ink);position:relative;transform:rotate(-3deg)}
+.bubble:after{content:"";position:absolute;left:34px;bottom:-16px;border:9px solid transparent;border-top:12px solid var(--ink)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.player{position:relative;height:620px}
+.blob{position:absolute;inset:40px -40px 30px 30px;background:var(--pink);border:3px solid var(--ink);border-radius:46% 54% 40% 60%/55% 45% 55% 45%;animation:morph 9s ease-in-out infinite}
+@keyframes morph{50%{border-radius:58% 42% 55% 45%/42% 58% 42% 58%}}
+.cut{position:absolute;bottom:20px;left:50%;height:560px;max-width:none;transform:translateX(-58%);filter:drop-shadow(6px 0 0 var(--cream)) drop-shadow(-6px 0 0 var(--cream)) drop-shadow(0 6px 0 var(--cream)) drop-shadow(0 -6px 0 var(--cream)) drop-shadow(8px 10px 0 rgba(0,0,0,.35));animation:rise .9s .4s cubic-bezier(.2,1.3,.4,1) both}
+@keyframes rise{from{transform:translate(-58%,80px);opacity:0}}
+.p1{position:absolute;top:0;left:0;font:30px 'Gochi Hand';transform:rotate(-8deg)}
+.p1 svg{display:block;margin:4px 0 0 40px}
+.card{position:absolute;right:-6px;top:90px;width:230px;background:var(--cream);color:var(--ink);border:3px solid var(--ink);border-radius:12px;box-shadow:6px 6px 0 var(--ink);transform:rotate(4deg);animation:float 4s ease-in-out infinite}
+.win-bar{background:var(--pink);border-bottom:3px solid var(--ink);padding:8px 10px;font:9px 'Press Start 2P';border-radius:9px 9px 0 0;display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--ink)}
+.card .body{padding:10px 12px;font-size:11px;line-height:1.55}
+.card .stat{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed #999;padding:3px 0}
+@keyframes float{50%{transform:rotate(4deg) translateY(-10px)}}
+.spark{position:absolute;color:var(--lime);font-size:34px;animation:twinkle 2.2s ease-in-out infinite}
+.spark.k2{color:var(--cream);font-size:22px;animation-delay:.7s}
+.spark.k3{color:var(--pink);font-size:26px;animation-delay:1.3s}
+@keyframes twinkle{50%{transform:scale(.4) rotate(45deg);opacity:.5}}
+.coin{position:absolute;width:26px;height:26px;border-radius:50%;background:var(--lime);border:3px solid var(--ink);display:grid;place-items:center;font:9px 'Press Start 2P';color:var(--ink);animation:spin 1.6s linear infinite}
+@keyframes spin{50%{transform:scaleX(.15)}}
+.hero .checker{position:absolute;left:0;right:0;bottom:0}
+
+/* MARQUEE */
+.marquee{background:var(--lime);color:var(--ink);border-block:3px solid var(--ink);overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-block;padding:16px 0;font:14px 'Press Start 2P';animation:scroll 28s linear infinite}
+.marquee span{margin:0 26px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* WORK */
+.work{background:var(--ink);padding:80px 6vw 100px}
+.sec-head{margin-bottom:34px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(40px,6vw,78px);color:var(--lime);text-shadow:5px 5px 0 var(--pink)}
+.sec-head p{max-width:440px;font-size:14px;line-height:1.6;opacity:.85}
+.tabs{margin-bottom:34px;display:flex;flex-wrap:wrap;gap:12px}
+.tab{font:10px 'Press Start 2P';padding:13px 14px;border:3px solid var(--cream);border-radius:9px;background:transparent;color:var(--cream);cursor:pointer;transition:.15s}
+.tab:hover{background:rgba(255,255,255,.08)}
+.tab.on{background:var(--lime);color:var(--ink);border-color:var(--lime);box-shadow:4px 4px 0 var(--pink)}
+.tab small{opacity:.6;margin-left:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.item{background:var(--cream);color:var(--ink);border:3px solid var(--cream);border-radius:14px;overflow:hidden;position:relative;cursor:pointer;transition:transform .2s,box-shadow .2s,opacity .6s}
+.item.hide{display:none}
+.item:hover{transform:rotate(-1.5deg) translateY(-6px);box-shadow:8px 8px 0 var(--pink)}
+.item:nth-child(even):hover{transform:rotate(1.5deg) translateY(-6px);box-shadow:8px 8px 0 var(--lime)}
+.item .media{aspect-ratio:3/4;overflow:hidden;background:#000;position:relative}
+.item video,.item img{width:100%;height:100%;object-fit:cover;display:block}
+.item .tag{position:absolute;top:10px;left:10px;z-index:2;font:8px 'Press Start 2P';background:var(--lime);color:var(--ink);border:2px solid var(--ink);padding:6px 7px;border-radius:6px}
+.item .tag.p{background:var(--pink)}
+.item .xp{position:absolute;right:10px;top:10px;z-index:2;font:8px 'Press Start 2P';color:var(--lime);text-shadow:2px 2px 0 var(--ink)}
+.item .play{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transition:.2s;background:rgba(17,17,17,.25)}
+.item:hover .play{opacity:1}
+.item .play b{width:58px;height:58px;border-radius:50%;background:var(--lime);border:3px solid var(--ink);display:grid;place-items:center;font-size:20px;box-shadow:4px 4px 0 var(--ink)}
+.item .cap{padding:12px 14px 14px;border-top:3px solid var(--ink)}
+.item h3{font:17px 'Bagel Fat One';text-transform:uppercase;line-height:1.05}
+.item p{font-size:11px;margin-top:4px;opacity:.7}
+
+/* MODAL */
+.modal{position:fixed;inset:0;z-index:100;background:rgba(17,17,17,.88);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.mwin{background:var(--cream);color:var(--ink);border:3px solid var(--ink);border-radius:14px;box-shadow:8px 8px 0 var(--pink);max-width:min(560px,100%);width:100%;max-height:calc(100vh - 40px);display:flex;flex-direction:column;overflow:hidden}
+.mwin .win-bar button{background:var(--ink);color:var(--lime);border:0;font:9px 'Press Start 2P';padding:6px 8px;border-radius:5px;cursor:pointer}
+.mmedia{background:#000;display:flex;justify-content:center;min-height:0;flex:1}
+.mmedia video,.mmedia img{max-height:calc(100vh - 210px);width:auto;max-width:100%;display:block;object-fit:contain}
+.minfo{padding:14px 16px}
+.minfo h3{font:22px 'Bagel Fat One';text-transform:uppercase}
+.minfo p{font-size:12px;margin-top:6px;line-height:1.5}
+
+/* QUEST LOG */
+.quests{padding:90px 6vw 100px;position:relative}
+.quests h2{font-size:clamp(40px,6vw,78px);color:var(--lime);text-shadow:5px 5px 0 var(--ink)}
+.qgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:40px}
+.quest{background:var(--cream);color:var(--ink);border:3px solid var(--ink);border-radius:14px;box-shadow:7px 7px 0 var(--ink);overflow:hidden}
+.quest .win-bar{background:var(--lime)}
+.quest:nth-child(4n+2) .win-bar,.quest:nth-child(4n+3) .win-bar{background:var(--pink)}
+.quest .qb{padding:16px 18px 18px}
+.quest h3{font:26px 'Bagel Fat One';text-transform:uppercase;line-height:1}
+.quest .role{font-weight:700;font-size:13px;margin-top:6px}
+.quest ul{margin:10px 0 0 18px;font-size:13px;line-height:1.55}
+.quest li{margin-bottom:4px}
+.quest .sub{font-size:12px;margin-top:8px;padding-top:8px;border-top:2px dashed #bbb;line-height:1.5}
+.side{margin-top:50px}
+.side h3.lbl{font:12px 'Press Start 2P';color:var(--lime);margin-bottom:18px}
+@media(max-width:860px){.qgrid{grid-template-columns:1fr}}
+
+/* INVENTORY */
+.inv{background:var(--cream);color:var(--ink);padding:90px 6vw 100px;border-top:3px solid var(--ink)}
+.inv h2{font-size:clamp(40px,6vw,78px);color:var(--pink);text-shadow:5px 5px 0 var(--ink)}
+.inv .level{color:var(--blue)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.slot{border:3px solid var(--ink);border-radius:14px;padding:18px;background:#fff;box-shadow:6px 6px 0 var(--ink)}
+.slot h4{font:11px 'Press Start 2P';margin-bottom:14px;color:var(--blue)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:12px;font-weight:700;border:2px solid var(--ink);border-radius:30px;padding:6px 12px;background:var(--cream);transition:.15s}
+.chip:hover{background:var(--lime);transform:rotate(-3deg)}
+.edu{margin-top:30px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;border:3px solid var(--ink);border-radius:14px;padding:18px;background:var(--lime);box-shadow:6px 6px 0 var(--ink)}
+.edu .lv{font:12px 'Press Start 2P'}
+.edu .sch{font-size:14px}
+@media(max-width:860px){.slots{grid-template-columns:1fr}}
+
+/* CONTINUE */
+.cont{background-color:var(--pink);color:var(--ink);padding:90px 6vw 60px;text-align:center;border-top:3px solid var(--ink)}
+.cont .level{color:var(--ink)}
+.cont h2{font-size:clamp(56px,10vw,150px);color:var(--lime);-webkit-text-stroke:3px var(--ink);text-shadow:7px 7px 0 var(--ink)}
+.cont .count{font:13px 'Press Start 2P';margin-top:18px;line-height:1.8}
+.cont .yes{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:34px}
+.cont .docs{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:18px}
+.cont .hand{font:28px 'Gochi Hand';margin-top:30px}
+footer{background:var(--ink);text-align:center;padding:22px;font:9px 'Press Start 2P';line-height:2;color:var(--cream)}
+footer b{color:var(--lime);font-weight:400}
+
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.player{height:520px}.cut{height:470px}.card{width:200px;top:60px}}
+@media(max-width:600px){
+  .hud{font-size:8px;padding:10px 14px}
+  .hero{padding:36px 22px 90px}
+  .hero-grid>div{min-width:0}
+  .edition{font-size:9px}
+  .bubble{font-size:20px;max-width:100%}
+  .btn{font-size:10px;padding:13px 14px}
+  .player{height:470px;margin-top:10px}
+  .blob{inset:40px 0 30px 10px}
+  .cut{height:420px}
+  .card{width:170px;right:0;top:auto;bottom:24px}
+  .card .body{font-size:9.5px}
+  .coin{display:none}
+  .work,.quests,.inv,.cont{padding-left:18px;padding-right:18px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .item h3{font-size:13px}.item p{font-size:10px}
+  .item .xp{display:none}
+  .tab{font-size:8px;padding:11px 10px}
+  .quest h3{font-size:22px}
+  .win-bar{font-size:8px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.slam,.reveal{opacity:1;transform:none}}
+</style>
 </head>
 <body>
 
-  <!-- Minimal Loader -->
-  <div class="loader" id="loader">
-    <div class="loader-content">
-      <div class="loader-brand">EZC</div>
-      <div class="loader-bar"><div class="loader-progress"></div></div>
+<header class="hud">
+  <span>P1 ERICK <span class="hearts">♥♥♥</span></span>
+  <nav><a href="#karya">KARYA</a><a href="#pengalaman">PENGALAMAN</a><a href="#skill">SKILL</a><a href="#kontak">KONTAK</a></nav>
+  <span class="score">SCORE <span id="score">000000</span></span>
+</header>
+
+<section class="hero gridbg">
+  <div class="hero-grid wrap">
+    <div>
+      <h1 class="title big">
+        <span class="l1 slam">Erick</span>
+        <span class="l2 slam">Zachary</span>
+        <span class="l3 slam">Cantona</span>
+      </h1>
+      <p class="edition">★ PORTOFOLIO 2026 EDITION ★<br><b>CONTENT CREATOR · VIDEO EDITOR · SOCIAL MEDIA</b></p>
+      <div class="bubble">dari ide sampai publikasi!</div>
+      <div class="cta">
+        <a class="btn lime" href="#karya"><span class="blink">▶</span> PRESS START</a>
+        <a class="btn pink" href="#kontak">♥ HUBUNGI</a>
+      </div>
+    </div>
+    <div class="player">
+      <div class="blob"></div>
+      <div class="p1">player 1
+        <svg width="70" height="60" viewBox="0 0 70 60" fill="none" stroke="#FFF5E1" stroke-width="3" stroke-linecap="round"><path d="M4 4 C 30 8, 52 22, 60 52"/><path d="M48 44 L60 54 L66 40"/></svg>
+      </div>
+      <img class="cut" src="assets/img/erick-cut.png" alt="Erick Zachary Cantona">
+      <div class="card">
+        <div class="win-bar"><span>PLAYER CARD</span><span>P1</span></div>
+        <div class="body">
+          <div class="stat"><span>NAMA</span><b>Erick Z. C.</b></div>
+          <div class="stat"><span>KELAS</span><b>Creator · Editor</b></div>
+          <div class="stat"><span>BASE</span><b>Bandung</b></div>
+          <div class="stat"><span>KARYA</span><b><span data-count="44" id="karyaCount">0</span></b></div>
+          <div class="stat"><span>VIEWS SHORTS</span><b><span data-count="234">0</span> rb</b></div>
+          <div style="margin-top:6px;font-weight:700">ITEM</div>
+          <div>CapCut · Canva · Kling AI · Magnific AI</div>
+        </div>
+      </div>
+      <span class="spark" style="left:6%;top:42%">✦</span>
+      <span class="spark k2" style="left:70%;top:6%">✦</span>
+      <span class="spark k3" style="left:18%;top:78%">✦</span>
+      <span class="coin" style="left:2%;bottom:40px">$</span>
+      <span class="coin" style="left:84%;bottom:70px;animation-delay:.4s">$</span>
     </div>
   </div>
+  <div class="checker"></div>
+</section>
 
-  <!-- Custom Cursor -->
-  <div class="cursor-dot" id="cursorDot"></div>
-  <div class="cursor-ring" id="cursorRing"></div>
+<div class="marquee"><div class="track" id="track"><span>KAEL</span>★<span>DROPLETS WORKSHOP</span>★<span>SILVERSIDE</span>★<span>CHORAL</span>★<span>CYGREATH PHOTOBOOTH</span>★<span>FISHBOWL FACTS</span>★</div></div>
 
-  <!-- Navigation Bar -->
-  <header class="navbar-wrapper">
-    <nav class="nav container" id="navbar">
-      <a href="#hero" class="nav-brand">
-        <span class="brand-monogram">EZC</span>
-        <span class="brand-text">Erick Cantona</span>
-      </a>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#experience" class="nav-link">Experience</a></li>
-        <li><a href="#portfolio" class="nav-link">Work</a></li>
-        <li><a href="#skills" class="nav-link">Expertise</a></li>
-        <li><a href="#contact" class="nav-cta">Contact</a></li>
-      </ul>
-
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </nav>
-  </header>
-
-  <!-- Hero Section -->
-  <section class="hero" id="hero">
-    <div class="container hero-container">
-      <div class="hero-content">
-        <div class="hero-badge animate-in">
-          <span class="pulse-dot"></span>
-          <span>Available for Selected Projects & Roles — 2026</span>
-        </div>
-
-        <h1 class="hero-title animate-in">
-          <span class="hero-name-gradient">Erick Zachary Cantona</span>
-        </h1>
-
-        <p class="hero-role animate-in">
-          <span class="role-pill">Creative Director</span>
-          <span class="role-divider">/</span>
-          <span class="role-pill">AI Specialist</span>
-          <span class="role-divider">/</span>
-          <span class="role-pill">Social Media Strategist</span>
-        </p>
-
-        <p class="hero-desc animate-in">
-          Mengubah ide menjadi konten visual memikat dan berdampak tinggi. Spesialis video editing dengan <strong>CapCut</strong> & <strong>Canva</strong>, AI generative video (<strong>Kling AI</strong> & <strong>Magnific AI</strong>), serta strategi pertumbuhan media sosial.
-        </p>
-
-        <div class="hero-actions animate-in">
-          <a href="#portfolio" class="btn btn-primary">
-            <span>Explore Work</span>
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="https://wa.me/6285938516986" target="_blank" class="btn btn-outline">
-            <span>Get in Touch</span>
-          </a>
-        </div>
-
-        <div class="hero-meta animate-in">
-          <div class="meta-item">
-            <span>22 Tahun</span>
-          </div>
-          <div class="meta-item">
-            <span>•</span>
-          </div>
-          <div class="meta-item">
-            <span>Bandung, Indonesia</span>
-          </div>
-          <div class="meta-item">
-            <span>•</span>
-          </div>
-          <div class="meta-item">
-            <span>Universitas Pendidikan Indonesia (S1)</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-visual animate-in">
-        <div class="profile-card">
-          <div class="profile-frame">
-            <img src="assets/profile.jpeg" alt="Erick Zachary Cantona" class="profile-photo" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800&auto=format&fit=crop&q=80'">
-          </div>
-          
-          <div class="floating-badge badge-top-right">
-            <div>
-              <strong>Droplets Workshop</strong>
-              <small>Social Media Management</small>
-            </div>
-          </div>
-
-          <div class="floating-badge badge-bottom-left">
-            <div>
-              <strong>22 Tahun</strong>
-              <small>AI & Video Editing Specialist</small>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="work" id="karya">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="level">LEVEL 01 — SELECT STAGE</span><h2 class="big">Karya<br>Pilihan</h2></div>
+      <p>Iklan brand, konten edukasi talking head + AI, kampanye produk, video AI, desain, sampai animasi YouTube. Klik kartu untuk memutar video dengan suara atau melihat gambar penuh.</p>
     </div>
-
-    <a href="#about" class="hero-scroll-indicator" aria-label="Scroll down">
-      <span>Scroll</span>
-      <div class="scroll-chevron"></div>
-    </a>
-  </section>
-
-  <!-- Clean Typography Strip -->
-  <div class="ticker-wrapper">
-    <div class="ticker-track">
-      <div class="ticker-item">CAPCUT PRO (EXPERT)</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">CANVA PRO (EXPERT)</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">KLING AI (GENERATIVE VIDEO)</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">MAGNIFIC AI (UPSCALE & RETOUCH)</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">RUNWAY GEN-3</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">ADOBE PREMIERE PRO</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">PHOTOSHOP</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">LIGHTROOM</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">MIDJOURNEY</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">SOCIAL MEDIA STRATEGY</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">WEDDING EVENT DIRECTION</div>
-      <div class="ticker-dot">•</div>
-      <!-- Loop Items -->
-      <div class="ticker-item">CAPCUT PRO (EXPERT)</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">CANVA PRO (EXPERT)</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">KLING AI (GENERATIVE VIDEO)</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">MAGNIFIC AI (UPSCALE & RETOUCH)</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">RUNWAY GEN-3</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">ADOBE PREMIERE PRO</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">PHOTOSHOP</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">LIGHTROOM</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">MIDJOURNEY</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">SOCIAL MEDIA STRATEGY</div>
-      <div class="ticker-dot">•</div>
-      <div class="ticker-item">WEDDING EVENT DIRECTION</div>
-      <div class="ticker-dot">•</div>
-    </div>
+    <div class="tabs" id="tabs"></div>
+    <div class="grid" id="grid"></div>
   </div>
+</section>
 
-  <!-- About Section -->
-  <section class="about section-spacing" id="about">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">About</span>
-        <h2 class="section-title">Visual craft, driven by technology.</h2>
-        <p class="section-desc">Mengkombinasikan ketajaman estetika dengan teknologi AI untuk melahirkan media komersial yang berdaya saing.</p>
-      </div>
-
-      <div class="about-grid">
-        <div class="about-text-col reveal">
-          <div>
-            <p class="about-lead">
-              Saya <strong>Erick Zachary Cantona</strong>, berusia <strong>22 tahun</strong>, profesional kreatif digital dan lulusan <strong>S1 Teknologi Pendidikan Universitas Pendidikan Indonesia</strong>.
-            </p>
-            <p class="about-p">
-              Saat ini, saya bertanggung jawab penuh atas <strong>Social Media Management di Droplets Workshop</strong>, mengelola strategi konten multiple brands, serta aktif memimpin koordinasi acara dan dokumentasi visual sebagai <strong>Wedding Organizer</strong>.
-            </p>
-            <p class="about-p">
-              Keahlian utama saya berfokus pada eksekusi cepat dan berkualitas tinggi menggunakan <strong>CapCut</strong> (paling mahir) untuk video editing dinamis, <strong>Canva</strong> (paling mahir) untuk visual grafik komersial, serta generasi video AI canggih melalui <strong>Kling AI</strong> dan <strong>Magnific AI</strong>.
-            </p>
-          </div>
-
-          <div class="about-stats-grid">
-            <div class="stat-card">
-              <span class="stat-number" data-target="3">3+</span>
-              <span class="stat-label">Years of Craft</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-number" data-target="15">15+</span>
-              <span class="stat-label">Brands Managed</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-number" data-target="100">100+</span>
-              <span class="stat-label">Assets Produced</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="about-cards-col reveal">
-          <div class="focus-card">
-            <div class="focus-info">
-              <h3>CapCut Video Mastery</h3>
-              <p>Produksi video dengan pacing cepat, sound design tepat, transisi halus, dan hook kuat berorientasi engagement tinggi.</p>
-            </div>
-          </div>
-
-          <div class="focus-card">
-            <div class="focus-info">
-              <h3>Canva & Graphic Retouch</h3>
-              <p>Desain promosi, materi iklan e-commerce, feed media sosial, dan layout tipografi modern berkonversi tinggi.</p>
-            </div>
-          </div>
-
-          <div class="focus-card">
-            <div class="focus-info">
-              <h3>Generative Video (Kling & Magnific)</h3>
-              <p>Penciptaan video sinematik berbasis AI, upscaling detail tekstur fotorealistik, dan manipulasi visual tingkat lanjut.</p>
-            </div>
-          </div>
-
-          <div class="focus-card">
-            <div class="focus-info">
-              <h3>Social Media Growth & Events</h3>
-              <p>Pengelolaan kalender editorial brand, siaran langsung penjualan (live host), dan manajemen dokumentasi event.</p>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="quests gridbg" id="pengalaman">
+  <div class="wrap">
+    <div class="reveal"><span class="level" style="color:var(--cream)">LEVEL 02 — QUEST LOG</span><h2 class="big">Pengalaman</h2></div>
+    <div class="qgrid">
+      <article class="quest reveal">
+        <div class="win-bar"><span>MAIN QUEST</span><span>DES 2025 – SEKARANG</span></div>
+        <div class="qb"><h3>KAEL</h3><div class="role">Social Media Manager &amp; Content Creator</div>
+          <ul><li>Mengelola Instagram brand: strategi dan ide konten, produksi visual dan video, serta interaksi dengan pengikut.</li><li>Membuat materi kampanye produk (feed, Story, video promo) untuk dompet dan tas kulit, dibantu AI tools.</li></ul>
+          <div class="sub"><b>Host Live (Apr 2025 – Mar 2026):</b> memandu sesi live yang mempertemukan produk dengan audiens.</div></div>
+      </article>
+      <article class="quest reveal">
+        <div class="win-bar"><span>MAIN QUEST</span><span>JAN 2026 – SEKARANG</span></div>
+        <div class="qb"><h3>Droplets Workshop</h3><div class="role">Content Creator &amp; Video Editor</div>
+          <ul><li>Memproduksi iklan brand 60 detik, Reels kegiatan workshop, poster promo, dan feed produk.</li><li>Membuat konten edukasi talking head dengan ilustrasi AI, teks kinetik, dan sound effect.</li><li>Ikut mengelola dan mengoptimalkan media sosial untuk interaksi audiens.</li></ul></div>
+      </article>
+      <article class="quest reveal">
+        <div class="win-bar"><span>MAIN QUEST</span><span>2023 – MAR 2026</span></div>
+        <div class="qb"><h3>Silverside</h3><div class="role">Social Media Manager, Video Editor &amp; Host Live</div>
+          <ul><li>Mengedit video promosi dan brand reel streetwear, serta mengelola konten media sosial brand.</li></ul>
+          <div class="sub"><b>Host Live &amp; Model Konten (Jan 2024 – Mar 2026):</b> memandu sesi live yang edukatif dan interaktif, serta tampil di materi promosi.</div></div>
+      </article>
+      <article class="quest reveal">
+        <div class="win-bar"><span>WEEKEND QUEST</span><span>2025 – SEKARANG</span></div>
+        <div class="qb"><h3>Cygreath Photobooth</h3><div class="role">Director &amp; PIC Photobooth</div>
+          <ul><li>Menangani photobooth di event dan pernikahan: mengarahkan gaya dan pose tamu selama sesi foto.</li><li>Bertanggung jawab atas operasional di lokasi acara, dari persiapan hingga sesi selesai.</li></ul></div>
+      </article>
+      <article class="quest reveal">
+        <div class="win-bar"><span>MAIN QUEST</span><span>JAN 2024 – MAR 2026</span></div>
+        <div class="qb"><h3>Choral</h3><div class="role">Content Creator</div>
+          <ul><li>Memproduksi konten video dengan pendekatan visual interaktif, dibantu AI tools.</li></ul></div>
+      </article>
     </div>
-  </section>
-
-  <!-- Experience Section -->
-  <section class="experience section-spacing" id="experience">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Career & Leadership</span>
-        <h2 class="section-title">Work & Education Journey</h2>
-        <p class="section-desc">Jejak pengalaman profesional dalam pengembangan brand, produksi konten, dan pendidikan.</p>
-      </div>
-
-      <div class="timeline reveal">
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h3>Social Media Management</h3>
-              <span class="timeline-badge active">2026 — Present</span>
-            </div>
-            <h4 class="timeline-company">Droplets Workshop</h4>
-            <p class="timeline-desc">Memimpin perencanaan strategi konten, pembuatan reel komersial, campaign visual, dan pengelolaan aset digital secara menyeluruh.</p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h3>Wedding Organizer (WO)</h3>
-              <span class="timeline-badge active">2024 — Present</span>
-            </div>
-            <h4 class="timeline-company">Independent & Partner Events</h4>
-            <p class="timeline-desc">Mengarahkan eksekusi acara pernikahan, koordinasi tim lapangan, manajemen alur rundown, dan pengawasan dokumentasi visual.</p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h3>Social Media Manager</h3>
-              <span class="timeline-badge active">2024 — Present</span>
-            </div>
-            <h4 class="timeline-company">Multiple Brands</h4>
-            <p class="timeline-desc">Mengelola strategi komunikasi media sosial untuk beberapa brand fashion dan gaya hidup, meningkatkan jangkauan organik dan konversi.</p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h3>Video Editor & Content Creator</h3>
-              <span class="timeline-badge">2023 — 2026</span>
-            </div>
-            <h4 class="timeline-company">Silverside</h4>
-            <p class="timeline-desc">Memproduksi konten video promosi streetwear, motion graphics, dan materi pemasaran e-commerce dengan CapCut Pro & Premiere.</p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h3>Live Stream Host</h3>
-              <span class="timeline-badge">2024 — 2025</span>
-            </div>
-            <h4 class="timeline-company">Silverside & Kael Leather Goods</h4>
-            <p class="timeline-desc">Memandu siaran langsung jualan (live commerce) e-commerce, mempresentasikan fitur produk, dan mengoptimalkan interaksi audiens.</p>
-          </div>
-        </div>
-
-        <!-- Education Items -->
-        <div class="timeline-item education-type">
-          <div class="timeline-dot edu-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h3>S1 Teknologi Pendidikan</h3>
-              <span class="timeline-badge edu-badge">2022 — 2026</span>
-            </div>
-            <h4 class="timeline-company">Universitas Pendidikan Indonesia (UPI)</h4>
-            <p class="timeline-desc">Pendalaman mendalam pada pengembangan media pembelajaran digital, teknologi instruksional, dan desain komunikasi visual.</p>
-          </div>
-        </div>
-
-        <div class="timeline-item education-type">
-          <div class="timeline-dot edu-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h3>Sekolah Menengah Atas (SMA)</h3>
-              <span class="timeline-badge edu-badge">MA Persis</span>
-            </div>
-            <h4 class="timeline-company">MA Persis Kota Bandung</h4>
-            <p class="timeline-desc">Pendidikan menengah tingkat atas dengan fokus pada pengembangan karakter, kepemimpinan, dan komunikasi.</p>
-          </div>
-        </div>
-
-        <div class="timeline-item education-type">
-          <div class="timeline-dot edu-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h3>Sekolah Menengah Pertama (SMP)</h3>
-              <span class="timeline-badge edu-badge">MTs Persis 1</span>
-            </div>
-            <h4 class="timeline-company">MTs Persis 1 Bandung</h4>
-            <p class="timeline-desc">Pendidikan tingkat pertama yang membangun landasan akademik dan keahlian organisasi dasar.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Portfolio Section -->
-  <section class="portfolio section-spacing" id="portfolio">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Featured Works</span>
-        <h2 class="section-title">Selected Portfolio</h2>
-        <p class="section-desc">Eksplorasi karya video AI, foto AI, desain grafis Canva, dan video editing CapCut.</p>
-      </div>
-
-      <!-- Category Filter Tabs -->
-      <div class="portfolio-tabs-wrapper reveal">
-        <div class="portfolio-tabs" id="portfolioTabs">
-          <button class="tab-btn active" data-filter="all">
-            <span>All</span>
-            <span class="tab-count">41</span>
-          </button>
-          <button class="tab-btn" data-filter="video-ai">
-            <span>AI Video</span>
-            <span class="tab-count">8</span>
-          </button>
-          <button class="tab-btn" data-filter="foto-ai">
-            <span>AI Photography</span>
-            <span class="tab-count">10</span>
-          </button>
-          <button class="tab-btn" data-filter="foto-editing">
-            <span>Photo Editing</span>
-            <span class="tab-count">14</span>
-          </button>
-          <button class="tab-btn" data-filter="video-editing">
-            <span>Video Editing</span>
-            <span class="tab-count">9</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Portfolio Grid -->
-      <div class="portfolio-grid" id="portfolioGrid">
-
-        <!-- ==================== 1. VIDEO AI (8 items) ==================== -->
-        <div class="portfolio-card video-card" data-category="video-ai" data-type="video" data-src="assets/portfolio/video-ai/vid-ai-05.mp4" data-title="Droplets Workshop — Promo AI" data-desc="Video promosi dengan visual AI dinamis dan pacing modern untuk Droplets Workshop.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-ai/vid-ai-05.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">AI Video</span>
-          </div>
-          <div class="card-caption">
-            <h3>Droplets Workshop Promo</h3>
-            <p>Generative visual motion campaign</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-ai" data-type="video" data-src="assets/portfolio/video-ai/vid-ai-02.mp4" data-title="Ageless — Cinematic AI Video" data-desc="Cinematic storytelling menggunakan text-to-video prompt tingkat lanjut dan color grading sinematik.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-ai/vid-ai-02.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">AI Video</span>
-          </div>
-          <div class="card-caption">
-            <h3>Ageless Cinematic</h3>
-            <p>Prompt-to-video storytelling</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-ai" data-type="video" data-src="assets/portfolio/video-ai/vid-ai-03.mp4" data-title="Greaper AI Character Creation" data-desc="Eksplorasi pembuatan karakter unik dan transformasi visual dengan teknologi AI.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-ai/vid-ai-03.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">AI Video</span>
-          </div>
-          <div class="card-caption">
-            <h3>Jadi Greaper AI</h3>
-            <p>AI character creation & motion</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-ai" data-type="video" data-src="assets/portfolio/video-ai/vid-ai-06.mp4" data-title="Greaper Cinematic Motion" data-desc="Eksplorasi visual motion dengan depth of field dan efek atmosfer AI.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-ai/vid-ai-06.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">AI Video</span>
-          </div>
-          <div class="card-caption">
-            <h3>Greaper Cinematic Motion</h3>
-            <p>Atmospheric dynamic motion</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-ai" data-type="video" data-src="assets/portfolio/video-ai/vid-ai-07.mp4" data-title="Wisdom AI — Conceptual Narrative" data-desc="Konsep visual filosofis dengan transisi AI yang halus dan kaya tekstur visual.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-ai/vid-ai-07.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">AI Video</span>
-          </div>
-          <div class="card-caption">
-            <h3>Wisdom AI Narrative</h3>
-            <p>Conceptual AI visual sequence</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-ai" data-type="video" data-src="assets/portfolio/video-ai/vid-ai-01.mp4" data-title="AI Motion Experiment 0819" data-desc="Eksperimen movement dan lighting realism dengan video generator AI.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-ai/vid-ai-01.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">AI Video</span>
-          </div>
-          <div class="card-caption">
-            <h3>AI Motion Experiment</h3>
-            <p>Generative movement study</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-ai" data-type="video" data-src="assets/portfolio/video-ai/vid-ai-04.mp4" data-title="Generative Visual Concept" data-desc="Kompilasi sekuens AI dengan tone visual berani dan futuristik.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-ai/vid-ai-04.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">AI Video</span>
-          </div>
-          <div class="card-caption">
-            <h3>Generative Visual Concept</h3>
-            <p>Bold futuristic AI sequence</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-ai" data-type="video" data-src="assets/portfolio/video-ai/vid-ai-1.mp4" data-title="Video Pembelajaran AI" data-desc="Konten edukasi visual berbasis AI untuk pembelajaran digital interaktif.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-ai/vid-ai-1.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">AI Video</span>
-          </div>
-          <div class="card-caption">
-            <h3>Video Pembelajaran AI</h3>
-            <p>AI-powered educational content</p>
-          </div>
-        </div>
-
-
-        <!-- ==================== 2. FOTO AI (10 items) ==================== -->
-        <div class="portfolio-card image-card" data-category="foto-ai" data-type="image" data-src="assets/portfolio/foto-ai/foto-ai-01.jpg" data-title="AI Portrait Series 01" data-desc="Potret sinematik generatif dengan pencahayaan dramatis berbasis AI.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-ai/foto-ai-01.jpg" alt="AI Portrait 01" loading="lazy">
-            <span class="card-tag">AI Photo</span>
-          </div>
-          <div class="card-caption">
-            <h3>AI Portrait Series 01</h3>
-            <p>Dramatic generative lighting</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-ai" data-type="image" data-src="assets/portfolio/foto-ai/foto-ai-02.jpg" data-title="AI Portrait Series 02" data-desc="Eksplorasi kedalaman karakter dengan AI generatif dan tone moody.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-ai/foto-ai-02.jpg" alt="AI Portrait 02" loading="lazy">
-            <span class="card-tag">AI Photo</span>
-          </div>
-          <div class="card-caption">
-            <h3>AI Portrait Series 02</h3>
-            <p>Moody character depth</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-ai" data-type="image" data-src="assets/portfolio/foto-ai/foto-ai-03.jpg" data-title="Fashion Lifestyle AI" data-desc="Generative streetwear aesthetic dengan pencahayaan studio berbasis AI.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-ai/foto-ai-03.jpg" alt="Fashion Lifestyle" loading="lazy">
-            <span class="card-tag">AI Photo</span>
-          </div>
-          <div class="card-caption">
-            <h3>Fashion Lifestyle</h3>
-            <p>Generative streetwear aesthetic</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-ai" data-type="image" data-src="assets/portfolio/foto-ai/foto-ai-04.jpg" data-title="Editorial Portrait Concept" data-desc="Potret editorial dengan tone warna sinematik dan pencahayaan moody.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-ai/foto-ai-04.jpg" alt="Editorial Portrait" loading="lazy">
-            <span class="card-tag">AI Photo</span>
-          </div>
-          <div class="card-caption">
-            <h3>Editorial Portrait</h3>
-            <p>Cinematic moody lighting</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-ai" data-type="image" data-src="assets/portfolio/foto-ai/foto-ai-05.jpg" data-title="Leather Goods Staging" data-desc="Render staging produk kerajinan kulit dengan komposisi presisi tinggi.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-ai/foto-ai-05.jpg" alt="Leather Goods" loading="lazy">
-            <span class="card-tag">AI Photo</span>
-          </div>
-          <div class="card-caption">
-            <h3>Leather Pouch Staging</h3>
-            <p>High-precision shadow render</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-ai" data-type="image" data-src="assets/portfolio/foto-ai/foto-ai-06.png" data-title="High-Definition Product Shot" data-desc="Render resolusi tinggi dengan depth of field dan kontras visual optimal.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-ai/foto-ai-06.png" alt="High-Definition Product" loading="lazy">
-            <span class="card-tag">AI Photo</span>
-          </div>
-          <div class="card-caption">
-            <h3>High-Definition Studio</h3>
-            <p>Balanced depth & contrast</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-ai" data-type="image" data-src="assets/portfolio/foto-ai/foto-ai-07.png" data-title="Product Macro Detail" data-desc="Close-up macro detail produk kulit dengan tekstur material realistis.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-ai/foto-ai-07.png" alt="Product Macro" loading="lazy">
-            <span class="card-tag">AI Photo</span>
-          </div>
-          <div class="card-caption">
-            <h3>Product Macro Detail</h3>
-            <p>Material texture realism</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-ai" data-type="image" data-src="assets/portfolio/foto-ai/foto-ai-08.png" data-title="Clean E-Commerce Asset" data-desc="Render bersih latar putih untuk keperluan e-commerce platform.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-ai/foto-ai-08.png" alt="E-Commerce Asset" loading="lazy">
-            <span class="card-tag">AI Photo</span>
-          </div>
-          <div class="card-caption">
-            <h3>Clean E-Commerce Asset</h3>
-            <p>Platform-ready product shot</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-ai" data-type="image" data-src="assets/portfolio/foto-ai/foto-ai-09.png" data-title="Multi-Angle Rendering" data-desc="Visualisasi sudut produk dengan detail jahitan dan material realistis.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-ai/foto-ai-09.png" alt="Multi-Angle Product" loading="lazy">
-            <span class="card-tag">AI Photo</span>
-          </div>
-          <div class="card-caption">
-            <h3>Material Detail Rendering</h3>
-            <p>Leather grain texture accuracy</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-ai" data-type="image" data-src="assets/portfolio/foto-ai/foto-ai-10.png" data-title="Atmospheric Bag Showcase" data-desc="Showcase tas dalam lingkungan bertema workshop klasik.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-ai/foto-ai-10.png" alt="Atmospheric Bag Showcase" loading="lazy">
-            <span class="card-tag">AI Photo</span>
-          </div>
-          <div class="card-caption">
-            <h3>Workshop Showcase</h3>
-            <p>Artisanal leathercraft setting</p>
-          </div>
-        </div>
-
-
-        <!-- ==================== 3. FOTO EDITING (14 items) ==================== -->
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-01.jpg" data-title="Poster Live Streaming — Silverside" data-desc="Desain poster promosi acara live e-commerce dibuat dengan Canva & Photoshop.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-01.jpg" alt="Poster Live Silverside" loading="lazy">
-            <span class="card-tag">Canva & Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Silverside Live Poster</h3>
-            <p>Commercial live event graphic</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-02.jpg" data-title="Payday Sale Promotional Banner" data-desc="Materi kampanye diskon gajian dengan tipografi Canva & visual tegas.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-02.jpg" alt="Payday Sale Banner" loading="lazy">
-            <span class="card-tag">Canva & Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Payday Campaign Banner</h3>
-            <p>Typography & promo asset</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-03.jpg" data-title="Coming Soon Collection Teaser" data-desc="Desain teaser peluncuran koleksi baru dengan vibe misterius dan estetika streetwear.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-03.jpg" alt="Coming Soon Teaser" loading="lazy">
-            <span class="card-tag">Canva & Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Coming Soon Teaser</h3>
-            <p>Streetwear apparel launch visual</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-04.jpg" data-title="Instagram Story Asset 01" data-desc="Format story 9:16 yang dioptimalkan untuk engagement dan swipe-up link media sosial.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-04.jpg" alt="Instagram Story 01" loading="lazy">
-            <span class="card-tag">Canva & Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Social Story Asset 01</h3>
-            <p>High-engagement story layout</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-05.jpg" data-title="Instagram Story Asset 02" data-desc="Koleksi layout story kedua untuk showcasing varian produk dan detail harga.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-05.jpg" alt="Instagram Story 02" loading="lazy">
-            <span class="card-tag">Canva & Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Social Story Asset 02</h3>
-            <p>Product showcase variation</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-06.jpg" data-title="Apparel Detail Retouch" data-desc="Manipulasi latar belakang dan perbaikan kontras produk streetwear.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-06.jpg" alt="Apparel Detail" loading="lazy">
-            <span class="card-tag">Retouching</span>
-          </div>
-          <div class="card-caption">
-            <h3>Apparel Detail Retouch</h3>
-            <p>Apparel color grading & isolation</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-07.jpg" data-title="Studio Product Isolation" data-desc="Pembersihan background dan penyelarasan tone warna katalog fashion.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-07.jpg" alt="Studio Product Isolation" loading="lazy">
-            <span class="card-tag">Retouching</span>
-          </div>
-          <div class="card-caption">
-            <h3>Product Isolation</h3>
-            <p>Clean studio lookbook asset</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-08.jpg" data-title="Lookbook Editorial Retouch" data-desc="Koreksi warna pakaian dan penyesuaian skin tone model secara profesional.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-08.jpg" alt="Lookbook Editorial" loading="lazy">
-            <span class="card-tag">Retouching</span>
-          </div>
-          <div class="card-caption">
-            <h3>Lookbook Retouch</h3>
-            <p>Color fidelity & skin tone balance</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-09.jpg" data-title="Background Fix & Composite" data-desc="Penggantian latar belakang dan penyelarasan perspektif visual produk.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-09.jpg" alt="Background Fix" loading="lazy">
-            <span class="card-tag">Retouching</span>
-          </div>
-          <div class="card-caption">
-            <h3>Background Fix</h3>
-            <p>Perspective & composite blend</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-10.jpg" data-title="Brand Photo Edit 01" data-desc="Edit foto brand komersial dengan penyesuaian exposure dan color grading.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-10.jpg" alt="Brand Photo 01" loading="lazy">
-            <span class="card-tag">Photo Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Brand Photo Edit 01</h3>
-            <p>Commercial exposure & grading</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-11.jpg" data-title="Brand Photo Edit 02" data-desc="Penyesuaian detail warna dan konsistensi visual brand komersial.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-11.jpg" alt="Brand Photo 02" loading="lazy">
-            <span class="card-tag">Photo Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Brand Photo Edit 02</h3>
-            <p>Brand color consistency</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-12.png" data-title="Creative Compositing & Blending" data-desc="Penggabungan aset grafis dengan foto produk untuk poster digital.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-12.png" alt="Creative Compositing" loading="lazy">
-            <span class="card-tag">Canva & Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Graphic Compositing</h3>
-            <p>Multi-layer visual compositing</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-13.png" data-title="Typographic Campaign Graphic" data-desc="Penyusunan tata letak tipografi modern dan elemen grafis untuk media sosial.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-13.png" alt="Typographic Campaign" loading="lazy">
-            <span class="card-tag">Canva & Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Typographic Layout</h3>
-            <p>Editorial graphic composition</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card image-card" data-category="foto-editing" data-type="image" data-src="assets/portfolio/foto-editing/foto-edit-14.png" data-title="Digital Poster Design" data-desc="Desain poster digital dengan elemen grafis kompleks dan hierarki tipografi.">
-          <div class="card-media">
-            <img src="assets/portfolio/foto-editing/foto-edit-14.png" alt="Digital Poster" loading="lazy">
-            <span class="card-tag">Canva & Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Digital Poster Design</h3>
-            <p>Complex graphic hierarchy</p>
-          </div>
-        </div>
-
-
-        <!-- ==================== 4. VIDEO EDITING (9 items) ==================== -->
-        <div class="portfolio-card video-card" data-category="video-editing" data-type="video" data-src="assets/portfolio/video-editing/vid-edit-01.mp4" data-title="Droplets Workshop — Commercial" data-desc="Video komersial resmi Droplets Workshop diedit dengan CapCut Pro & sound design dinamis.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-editing/vid-edit-01.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">CapCut Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Droplets Workshop Commercial</h3>
-            <p>High-energy commercial cut</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-editing" data-type="video" data-src="assets/portfolio/video-editing/vid-edit-02.mp4" data-title="Droplets Brand Showcase" data-desc="Eksplorasi brand identity Droplets dengan visual ritmis dan color grading dinamis.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-editing/vid-edit-02.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">CapCut Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Droplets Brand Showcase</h3>
-            <p>Brand identity motion reel</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-editing" data-type="video" data-src="assets/portfolio/video-editing/vid-edit-03.mp4" data-title="TikTok Short-Form Content" data-desc="Format video vertikal 9:16 berkecepatan tinggi dengan caption dinamis dan hook retensi tinggi.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-editing/vid-edit-03.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">CapCut Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>High-Retention TikTok Reel</h3>
-            <p>Paced hook & dynamic captions</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-editing" data-type="video" data-src="assets/portfolio/video-editing/vid-edit-04.mp4" data-title="Video Editing Showreel" data-desc="Kompilasi portfolio video editing komersial, motion graphic, dan grading film pendek.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-editing/vid-edit-04.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">CapCut & Premiere</span>
-          </div>
-          <div class="card-caption">
-            <h3>Commercial Editing Reel</h3>
-            <p>Post-production compilation</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-editing" data-type="video" data-src="assets/portfolio/video-editing/vid-edit-05.mp4" data-title="Silverside Streetwear Reel" data-desc="Konten video media sosial untuk brand pakaian Silverside dengan musik trend dan beat sync.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-editing/vid-edit-05.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">CapCut Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Silverside Streetwear Reel</h3>
-            <p>Beat-sync brand content</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-editing" data-type="video" data-src="assets/portfolio/video-editing/vid-edit-06.mp4" data-title="Boxing Sabuk Product Video" data-desc="Video produk dinamis untuk produk sabuk boxing dengan transisi energetik.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-editing/vid-edit-06.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">CapCut Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Boxing Sabuk Product Video</h3>
-            <p>Energetic product showcase</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-editing" data-type="video" data-src="assets/portfolio/video-editing/vid-edit-07.mp4" data-title="Short Content Production" data-desc="Produksi konten pendek dengan pacing cepat untuk distribusi media sosial.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-editing/vid-edit-07.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">CapCut Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Short Content Production</h3>
-            <p>Fast-paced social media cut</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-editing" data-type="video" data-src="assets/portfolio/video-editing/vid-edit-08.mp4" data-title="Outro Production 01" data-desc="Produksi sequence outro brand untuk penutup konten YouTube & media sosial.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-editing/vid-edit-08.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">Motion Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Brand Outro 01</h3>
-            <p>Channel identity sequence</p>
-          </div>
-        </div>
-
-        <div class="portfolio-card video-card" data-category="video-editing" data-type="video" data-src="assets/portfolio/video-editing/vid-edit-09.mp4" data-title="Event Documentation Edit" data-desc="Pengeditan video dokumentasi event dengan narasi visual mengalir dan warna konsisten.">
-          <div class="card-media">
-            <video src="assets/portfolio/video-editing/vid-edit-09.mp4" autoplay muted loop playsinline preload="auto"></video>
-            <div class="play-overlay">
-              <div class="play-button"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div>
-            </div>
-            <span class="card-tag">CapCut Edit</span>
-          </div>
-          <div class="card-caption">
-            <h3>Event Documentation</h3>
-            <p>Visual narrative & grading</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills Section (Apple Bento Style) -->
-  <section class="skills section-spacing" id="skills">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Expertise</span>
-        <h2 class="section-title">Tools & Capabilities</h2>
-        <p class="section-desc">Penguasaan mendalam pada CapCut & Canva, diperkuat dengan generative AI terkini.</p>
-      </div>
-
-      <div class="skills-grid reveal">
-        <div class="skill-category-card">
-          <div class="skill-header">
-            <h3>Video Editing</h3>
-          </div>
-          <p class="skill-desc">Keahlian paling utama dalam editing video cepat, transisi, sound design, dan efek retensi tinggi.</p>
-          <ul class="skill-items">
-            <li><span>CapCut Pro / Desktop</span> <strong>Paling Mahir (Expert)</strong></li>
-            <li><span>Adobe Premiere Pro</span> <strong>Mahir</strong></li>
-            <li><span>DaVinci Resolve</span> <strong>Familiar</strong></li>
-            <li><span>Vertical Video / Reels / TikTok</span> <strong>Expertise</strong></li>
-          </ul>
-        </div>
-
-        <div class="skill-category-card">
-          <div class="skill-header">
-            <h3>Photo & Graphic</h3>
-          </div>
-          <p class="skill-desc">Keahlian utama dalam pembuatan poster komersial, banner promosi, dan feed media sosial.</p>
-          <ul class="skill-items">
-            <li><span>Canva Pro</span> <strong>Paling Mahir (Expert)</strong></li>
-            <li><span>Adobe Photoshop</span> <strong>Mahir</strong></li>
-            <li><span>Adobe Lightroom</span> <strong>Mahir</strong></li>
-            <li><span>Social Media Feed & Stories</span> <strong>Expertise</strong></li>
-          </ul>
-        </div>
-
-        <div class="skill-category-card">
-          <div class="skill-header">
-            <h3>Generative AI</h3>
-          </div>
-          <p class="skill-desc">Pemanfaatan AI mutakhir untuk upscaling detail dan penciptaan video sinematik.</p>
-          <ul class="skill-items">
-            <li><span>Kling AI</span> <strong>Mahir (Generative Video)</strong></li>
-            <li><span>Magnific AI</span> <strong>Mahir (Upscale & Detail)</strong></li>
-            <li><span>Runway Gen-3 Alpha</span> <strong>Mahir</strong></li>
-            <li><span>Midjourney v6</span> <strong>Biasa Saja / Menengah</strong></li>
-          </ul>
-        </div>
-
-        <div class="skill-category-card">
-          <div class="skill-header">
-            <h3>Strategy & Operations</h3>
-          </div>
-          <p class="skill-desc">Penyusunan strategi konten, manajemen kalender publikasi, analisis insight, dan event.</p>
-          <ul class="skill-items">
-            <li><span>Instagram & TikTok Strategy</span> <strong>Mahir</strong></li>
-            <li><span>Editorial Calendar Planning</span> <strong>Mahir</strong></li>
-            <li><span>Live Commerce Presentation</span> <strong>Mahir</strong></li>
-            <li><span>Wedding Event Direction</span> <strong>Mahir</strong></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section class="contact section-spacing" id="contact">
-    <div class="container">
-      <div class="contact-box reveal">
-        <div class="contact-details">
-          <span class="section-tag">Contact</span>
-          <h2 class="contact-title">Let’s collaborate.</h2>
-          <p class="contact-sub">
-            Terbuka untuk peluang kerja sama produksi video AI, creative direction, atau pengelolaan media sosial brand Anda.
-          </p>
-
-          <div class="contact-list">
-            <a href="https://wa.me/6285938516986" target="_blank" class="contact-card-item">
-              <div class="contact-icon-bubble">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              </div>
-              <div class="contact-meta">
-                <span class="contact-label">WhatsApp</span>
-                <strong class="contact-val">+62 859-3851-6986</strong>
-              </div>
-            </a>
-
-            <a href="mailto:erickzachary27@gmail.com" class="contact-card-item">
-              <div class="contact-icon-bubble">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              </div>
-              <div class="contact-meta">
-                <span class="contact-label">Email</span>
-                <strong class="contact-val">erickzachary27@gmail.com</strong>
-              </div>
-            </a>
-
-            <a href="https://www.instagram.com/erickzacharyc_/" target="_blank" class="contact-card-item">
-              <div class="contact-icon-bubble">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="18" cy="6" r="1.5" fill="currentColor"/></svg>
-              </div>
-              <div class="contact-meta">
-                <span class="contact-label">Instagram</span>
-                <strong class="contact-val">@erickzacharyc_</strong>
-              </div>
-            </a>
-
-            <a href="https://www.tiktok.com/@erickkk_zc?is_from_webapp=1&sender_device=pc" target="_blank" class="contact-card-item">
-              <div class="contact-icon-bubble">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5v3a3 3 0 0 1-3-3v11a7 7 0 1 1-7-7v3a4 4 0 0 0 4 4z"/></svg>
-              </div>
-              <div class="contact-meta">
-                <span class="contact-label">TikTok</span>
-                <strong class="contact-val">@erickkk_zc</strong>
-              </div>
-            </a>
-          </div>
-        </div>
-
-        <div class="contact-card-visual">
-          <div class="business-card-inner">
-            <div class="business-card-header">
-              <img src="assets/profile.jpeg" alt="Erick Zachary Cantona" class="business-avatar" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80'">
-              <div>
-                <h4>Erick Zachary Cantona</h4>
-                <p>Creative Director & AI Specialist</p>
-              </div>
-            </div>
-            <div class="business-card-body">
-              <p>Specializing in high-converting visual media, generative AI videos, CapCut editing, and social media brand growth.</p>
-            </div>
-            <div class="business-card-footer">
-              <span>Bandung, Indonesia</span>
-              <a href="https://wa.me/6285938516986" target="_blank" class="card-btn-sm">Connect</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-container">
-      <div class="footer-brand">
-        <span class="brand-monogram">EZC</span>
-        <span>© 2026 Erick Zachary Cantona. All rights reserved.</span>
-      </div>
-      <div class="footer-links">
-        <a href="#hero">Back to top ↑</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Lightbox Modal -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
-    <button class="lightbox-close" id="lightboxClose" aria-label="Close dialog">&times;</button>
-    <div class="lightbox-content">
-      <div class="lightbox-media" id="lightboxMediaContainer"></div>
-      <div class="lightbox-info">
-        <h3 id="lightboxTitle"></h3>
-        <p id="lightboxDesc"></p>
+    <div class="side">
+      <h3 class="lbl reveal">★ SIDE QUEST — PROYEK PRIBADI</h3>
+      <div class="qgrid" style="margin-top:0">
+        <article class="quest reveal">
+          <div class="win-bar"><span>SIDE QUEST</span><span>2024 – SEKARANG</span></div>
+          <div class="qb"><h3>YouTube &amp; TikTok</h3><div class="role">Kreator &amp; Live Streamer</div>
+            <ul><li>Membuat video dan siaran live game Roblox; salah satu Shorts mencapai sekitar 234 ribu views dalam 28 hari.</li></ul></div>
+        </article>
+        <article class="quest reveal">
+          <div class="win-bar"><span>SIDE QUEST</span><span>NOV 2026 – SEKARANG</span></div>
+          <div class="qb"><h3>Fishbowl Facts</h3><div class="role">Kreator Animasi Edukasi (YouTube)</div>
+            <ul><li>Menggarap animasi 2D edukasi berbahasa Inggris: naskah, karakter, voice over, musik, subtitle, dan thumbnail.</li></ul></div>
+        </article>
       </div>
     </div>
   </div>
+</section>
 
-  <script src="script.js"></script>
+<section class="inv" id="skill">
+  <div class="wrap">
+    <div class="reveal"><span class="level">LEVEL 03 — INVENTORY</span><h2 class="big">Skill &amp; Item</h2></div>
+    <div class="slots">
+      <div class="slot reveal"><h4>KONTEN &amp; MEDSOS</h4><div class="chips"><span class="chip">Ide &amp; perencanaan konten</span><span class="chip">Manajemen Instagram</span><span class="chip">Editing video pendek</span><span class="chip">Storytelling</span><span class="chip">Thumbnail</span></div></div>
+      <div class="slot reveal"><h4>KOMUNIKASI</h4><div class="chips"><span class="chip">Live hosting</span><span class="chip">Public speaking</span><span class="chip">MC seminar kesehatan</span></div></div>
+      <div class="slot reveal"><h4>PERANGKAT</h4><div class="chips"><span class="chip">CapCut</span><span class="chip">Canva</span><span class="chip">Kling AI</span><span class="chip">Magnific AI</span><span class="chip">AI tools video &amp; gambar</span></div></div>
+    </div>
+    <div class="edu reveal"><span class="lv">★ LEVEL UP!</span><span class="sch"><b>S1 Teknologi Pendidikan</b> — Universitas Pendidikan Indonesia, 2022–2026</span></div>
+  </div>
+</section>
+
+<section class="cont gridbg" id="kontak">
+  <span class="level">LEVEL 04 — CONTINUE?</span>
+  <h2 class="big">Continue?</h2>
+  <p class="count">INSERT COIN <span class="blink">▮</span><br>AYO BIKIN KONTEN BARENG</p>
+  <div class="yes">
+    <a class="btn lime" href="https://wa.me/6285938516986" target="_blank" rel="noopener">▶ WHATSAPP</a>
+    <a class="btn cream" href="mailto:erickzachary27@gmail.com">✉ EMAIL</a>
+    <a class="btn cream" href="https://www.instagram.com/erickzacharyc_/" target="_blank" rel="noopener">IG @erickzacharyc_</a>
+    <a class="btn cream" href="https://www.tiktok.com/@erickkk_zc" target="_blank" rel="noopener">TIKTOK @erickkk_zc</a>
+  </div>
+  <div class="docs">
+    <a class="btn lime" href="assets/docs/CV_Erick_Zachary_Cantona.pdf" target="_blank" rel="noopener">⬇ CV (PDF)</a>
+    <a class="btn lime" href="assets/docs/Portofolio_Erick_Zachary_Cantona.pdf" target="_blank" rel="noopener">⬇ PORTOFOLIO (PDF)</a>
+  </div>
+  <p class="hand">0859-3851-6986 · erickzachary27@gmail.com · Bandung</p>
+</section>
+<div class="checker"></div>
+<footer><b>THANK YOU FOR PLAYING</b><br>© 2026 ERICK ZACHARY CANTONA</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="mwin">
+    <div class="win-bar"><span id="mtag">VIDEO</span><button id="mclose" aria-label="Tutup">X TUTUP</button></div>
+    <div class="mmedia" id="mmedia"></div>
+    <div class="minfo"><h3 id="mtitle"></h3><p id="mdesc"></p></div>
+  </div>
+</div>
+
+<script>
+const T='assets/portfolio/terbaru/', P='assets/portfolio/pilihan/';
+// [kategori, tipe (v=video, i=gambar), file tanpa ekstensi, judul, sub, deskripsi]
+const W=[
+ ['terbaru','v',T+'talkinghead-ai-santa','Talking Head + AI','Konten edukasi Droplets Workshop','Konten edukasi untuk Droplets Workshop tentang asal-usul Santa Claus. Saya tampil sebagai narator, digabung ilustrasi AI, foto arsip, teks kinetik, dan sound effect.'],
+ ['terbaru','v',T+'droplets-ads','Droplets Ads 60s','Iklan brand kerajinan & merch','Iklan 60 detik untuk Droplets Workshop: hook, proses produksi, sosok owner, angka pencapaian, dan ajakan memesan.'],
+ ['terbaru','i',T+'kael-nandao-feed1','KAEL Nandao X','Feed kampanye dompet kulit','Feed Instagram untuk kampanye dompet Nandao X dari KAEL.'],
+ ['animasi','v',T+'fishbowl-sea-otters','Why Sea Otters Hold Hands','Animasi Fishbowl Facts','Animasi 2D edukasi berbahasa Inggris untuk channel YouTube Fishbowl Facts: karakter, voice over, musik, dan subtitle.'],
+ ['terbaru','i',T+'droplets-poster','Droplets Poster','Poster brand souvenir & merch','Poster promo Droplets Workshop dengan gaya stiker yang ramai dan berwarna.'],
+ ['terbaru','i',T+'kael-nandao-story1','Built to Last','Story kampanye KAEL','Instagram Story kampanye dompet Nandao X.'],
+ ['terbaru','v',T+'droplets-workshop-reels','Workshop Reels','Kegiatan Droplets Workshop','Reels dokumentasi kegiatan workshop dengan pacing cepat dan teks kinetik.'],
+ ['terbaru','i',T+'kael-austin','KAEL Austin','Visual produk tas','Visual produk tas Austin untuk video promo KAEL.'],
+ ['terbaru','i',T+'kael-nandao-story2','Slim. Sturdy.','Story kampanye KAEL','Instagram Story kampanye dompet Nandao X.'],
+ ['terbaru','i',T+'droplets-feed-grid','Droplets Feed','Grid feed produk kulit','Rangkaian feed Instagram produk Droplets Workshop.'],
+ ['terbaru','i',T+'kael-nandao-feed2','Nandao X Lifestyle','Visual lifestyle KAEL','Visual lifestyle untuk kampanye dompet Nandao X.'],
+ ['terbaru','i',T+'kael-nandao-story3','Crafted with Care','Story kampanye KAEL','Instagram Story kampanye dompet Nandao X.'],
+ ['animasi','i',T+'fishbowl-thumb-1','They Hold Hands?!','Thumbnail Fishbowl Facts','Thumbnail YouTube Shorts dengan hook pertanyaan besar.'],
+ ['animasi','i',T+'fishbowl-thumb-3','Master of Disguise','Thumbnail Fishbowl Facts','Thumbnail YouTube Shorts.'],
+ ['animasi','i',T+'fishbowl-thumb-4','It Has 3 Hearts?!','Thumbnail Fishbowl Facts','Thumbnail YouTube Shorts.'],
+ ['animasi','i',T+'fishbowl-thumb-5','Your Eyes See Millions','Thumbnail Fishbowl Facts','Thumbnail YouTube Shorts.'],
+ ['animasi','i',T+'fishbowl-thumb-2','Why One Leg?!','Thumbnail Fishbowl Facts','Thumbnail YouTube Shorts.'],
+ ['animasi','i',T+'fishbowl-thumb-6','Memories Are Fake?!','Thumbnail Fishbowl Facts','Thumbnail YouTube Shorts.'],
+ ['video','v',P+'vid-edit-01','Droplets Commercial','Animasi · CapCut','Video komersial animasi untuk Droplets Workshop.'],
+ ['video','v',P+'vid-edit-02','Droplets Brand Showcase','Ilustrasi · CapCut','Video brand showcase Droplets dengan gaya ilustrasi sketsa.'],
+ ['video','v',P+'vid-edit-03','Konten Pendek Berbicara','Caption dinamis','Konten pendek talking head dengan caption dinamis.'],
+ ['video','v',P+'vid-edit-09','Video Produk Apparel','Lookbook · CapCut','Video produk apparel bergaya lookbook.'],
+ ['video','v',P+'vid-edit-05','Outro Logo Silverside','Motion logo','Outro logo animasi untuk Silverside.'],
+ ['ai','v',P+'vid-ai-05','Promo Droplets AI','Video AI','Video promosi Droplets Workshop dengan visual AI.'],
+ ['ai','v',P+'vid-ai-07','Silverside Urban','Fashion AI','Video fashion AI untuk kaos Silverside di jalanan kota.'],
+ ['ai','v',P+'vid-ai-02','Silverside Warehouse','Fashion AI','Video fashion AI dengan suasana gudang industrial.'],
+ ['ai','v',P+'vid-ai-06','Cave Cinematic','Fashion AI','Video AI sinematik dengan latar gua.'],
+ ['ai','v',P+'vid-ai-01','Café Look','Fashion AI','Video fashion AI dengan suasana kafe.'],
+ ['foto','i',P+'foto-ai-03','Diamond Backpack','Foto produk AI','Visual produk AI untuk tas KAEL.'],
+ ['foto','i',P+'foto-ai-05','Diamond Lifestyle','Foto produk AI','Visual lifestyle AI untuk tas KAEL.'],
+ ['foto','i',P+'foto-ai-06','Ohio Backpack','Foto produk AI','Visual produk AI untuk tas KAEL.'],
+ ['foto','i',P+'foto-ai-08','Cherokee Pouch','Foto produk AI','Visual produk AI untuk pouch kulit.'],
+ ['foto','i',P+'foto-ai-09','Cherokee Double Zipper','Foto produk AI','Visual produk AI untuk pouch kulit.'],
+ ['foto','i',P+'foto-ai-04','12.12 Sale','Kampanye promo','Visual kampanye promo 12.12 untuk produk kulit.'],
+ ['foto','i',P+'foto-ai-01','Custom Merchandise','Poster Droplets','Poster AI untuk layanan custom merchandise Droplets Workshop.'],
+ ['desain','i',P+'foto-edit-04','Fury','Desain kampanye','Desain kampanye apparel.'],
+ ['desain','i',P+'foto-edit-05','Falcon Evolution','Desain kampanye Silverside','Desain kampanye apparel Silverside.'],
+ ['desain','i',P+'foto-edit-12','Silverside Fury','Desain rilisan','Desain poster rilisan Silverside.'],
+ ['desain','i',P+'foto-edit-10','Road Night','Poster apparel','Poster apparel dengan komposisi grafis.'],
+ ['desain','i',P+'foto-edit-08','Droplets Workshop','Poster brand','Poster brand Droplets Workshop.'],
+ ['desain','i',P+'foto-edit-07','The Wolf of Lowongan Kerja','Poster parodi','Poster kreatif bergaya parodi film.'],
+ ['desain','i',P+'foto-edit-02','Payday Sale','Banner promo','Banner promo payday untuk apparel.'],
+ ['desain','i',P+'foto-edit-03','Coming Soon','Teaser koleksi','Teaser peluncuran koleksi baru.'],
+];
+const CATS=[['terbaru','TERBARU'],['semua','SEMUA'],['video','VIDEO EDIT'],['ai','VIDEO AI'],['foto','FOTO AI & PRODUK'],['desain','DESAIN'],['animasi','ANIMASI']];
+const groups={semua:()=>true,terbaru:c=>c==='terbaru'||c==='animasi'};
+const grid=document.getElementById('grid'), tabs=document.getElementById('tabs');
+document.getElementById('karyaCount').dataset.count=W.length;
+W.forEach((w,i)=>{
+  const [c,t,f,ti,sub]=w;
+  const el=document.createElement('div');
+  el.className='item'; el.dataset.cat=c; el.dataset.i=i;
+  const tag={video:'VIDEO',ai:'VIDEO AI',foto:'FOTO',desain:'DESAIN',animasi:t==='v'?'ANIMASI':'THUMBNAIL',terbaru:t==='v'?'VIDEO':'DESAIN'}[c];
+  el.innerHTML=`<span class="tag ${t==='v'?'':'p'}">${tag}</span>${t==='v'?'<span class="xp">+100 XP</span>':''}<div class="media">${t==='v'?`<video src="${f}.mp4" poster="${f}-poster.jpg" muted loop playsinline preload="none"></video><div class="play"><b>▶</b></div>`:`<img src="${f}.jpg" alt="${ti}" loading="lazy">`}</div><div class="cap"><h3>${ti}</h3><p>${sub}</p></div>`;
+  grid.appendChild(el);
+});
+CATS.forEach(([k,l])=>{
+  const f=groups[k]||(c=>c===k);
+  const b=document.createElement('button'); b.className='tab'+(k==='terbaru'?' on':''); b.innerHTML=`${l} <small>${W.filter(w=>f(w[0])).length}</small>`;
+  b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');filter(k)};
+  tabs.appendChild(b);
+});
+// video di grid: main saat terlihat, berhenti saat tidak (hemat kuota)
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='metadata';v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
+document.querySelectorAll('.item video').forEach(v=>vio.observe(v));
+function filter(k){const f=groups[k]||(c=>c===k);document.querySelectorAll('.item').forEach(el=>el.classList.toggle('hide',!f(el.dataset.cat)))}
+filter('terbaru');
+// jendela pemutar
+const modal=document.getElementById('modal'),mm=document.getElementById('mmedia');
+grid.addEventListener('click',e=>{const it=e.target.closest('.item');if(!it)return;const [c,t,f,ti,sub,d]=W[+it.dataset.i];
+  document.querySelectorAll('.item video').forEach(v=>v.pause());
+  mm.innerHTML=t==='v'?`<video src="${f}.mp4" controls autoplay playsinline></video>`:`<img src="${f}.jpg" alt="${ti}">`;
+  document.getElementById('mtag').textContent=t==='v'?'▶ NOW PLAYING':'★ VIEW';
+  document.getElementById('mtitle').textContent=ti;document.getElementById('mdesc').textContent=d;
+  modal.classList.add('open');document.body.style.overflow='hidden';});
+function closeM(){modal.classList.remove('open');mm.innerHTML='';document.body.style.overflow=''}
+document.getElementById('mclose').onclick=closeM;modal.onclick=e=>{if(e.target===modal)closeM()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
+// skor HUD
+const sc=document.getElementById('score');let s=0;const tm=setInterval(()=>{s++;sc.textContent=String(s*46).padStart(6,'0');if(s>=W.length)clearInterval(tm)},28);
+// marquee
+const tr=document.getElementById('track');tr.innerHTML+=tr.innerHTML;
+// angka player card
+setTimeout(()=>document.querySelectorAll('[data-count]').forEach(el=>{const n=+el.dataset.count;let i=0;const k=setInterval(()=>{i+=Math.ceil(n/40);if(i>=n){i=n;clearInterval(k)}el.textContent=i},30)}),900);
+// muncul saat discroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
